@@ -43,6 +43,7 @@ The distribution of crime varies over time.  The probability of crime occurring 
 We can view the crime data as a point cloud, and try to figure out things about it geometrically/topologically.  We can think of the crimes as circles representing hotspots, and push out from them.  We can look at how the area affected changes as we push out more and more.  We can use this to figure out things like how large the features of our crime set are and other things.  Moreover, we can apply this to the time component as well, and see how features in time dependence persist with respect to time. 
 
 ######References
+https://plot.ly/python/alpha-shapes/#generating-alpha-shape-of-a-set--of-2d-points
 https://datafloq.com/read/los-angeles-police-department-predicts-fights-crim/279
 http://bgr.com/2016/05/23/court-risk-assessment-algorithm-northpointe/
 http://graymattersystems.com/big-data-crime-patterns/
