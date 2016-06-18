@@ -38,4 +38,4 @@ Baltimore Data
 | Parking Facilities | <https://data.baltimorecity.gov/Transportation/Parking-Facilities/e29s-jddm> | | | |
 | Charm City Circulator Routes | <https://data.baltimorecity.gov/Transportation/Charm-City-Circulator-Routes/97wh-u9j5> | | | |
 | Grocery Stores | <https://data.baltimorecity.gov/Health/Grocery-Stores/uuwk-975y> | | | |
-| MDTA Accidents Map | | | | |
+| MDTA Accidents Map | Link is confusing and takes you to an online map, but it EXISTS! | | | |
