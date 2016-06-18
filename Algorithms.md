@@ -1,1 +1,11 @@
 https://datafloq.com/read/los-angeles-police-department-predicts-fights-crim/279
+http://research.microsoft.com/en-us/news/features/shortestpath-070709.aspx
+http://research.microsoft.com/apps/pubs/default.aspx?id=60764
+http://bgr.com/2016/05/23/court-risk-assessment-algorithm-northpointe/
+http://graymattersystems.com/big-data-crime-patterns/
+https://datafloq.com/read/los-angeles-police-department-predicts-fights-crim/279
+http://www.iaca.net/dc_about_ca.asp
+http://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/
+http://www.ams.org/journals/bull/2008-45-01/S0273-0979-07-01191-3/
+http://www.ncbi.nlm.nih.gov/pubmed/9222792
+http://nowak.ece.wisc.edu/SLT09.html
