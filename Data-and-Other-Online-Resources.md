@@ -3,9 +3,8 @@
 | Source | Link | Description | Status | Notes |
 |--------|------|-------------|--------|-------|
 | BPD Part 1 Victim Based Crime Data | <https://data.baltimorecity.gov/Public-Safety/BPD-Part-1-Victim-Based-Crime-Data/wsfq-mvij> ||||
-| Crime & Safety 2010-2012 | <https://data.baltimorecity.gov/Neighborhoods/Crime-Safety-2010-2012-/ieq6-dzfz> | | | |
-| Crime & Safety 2010-2014 | <https://data.baltimorecity.gov/Neighborhoods/Crime-Safety-2010-2014-/qmw9-b8ep> | | | |
-| Crime & Safety 2010-2014 - Shape | <https://data.baltimorecity.gov/Neighborhoods/Crime-Safety-2010-2014-Shape/bywi-mtiu> | | | |
+| Crime & Safety 2010-2014 | <http://bniajfi.org/vital_signs/data_downloads> | | | |
+| Crime & Safety 2010-2014 - Shape | <http://bniajfi.org/vital_signs/data_downloads> | | | |
 | BPD Officer Involved Use of Force | <https://data.baltimorecity.gov/Public-Safety/BPD-Officer-Involved-Use-Of-Force/3w4d-kckv> | | | |
 | BPD Districts | <https://data.baltimorecity.gov/dataset/BPD-Districts/t8n4-my4m> | | | |
 | BPD Arrests | <https://data.baltimorecity.gov/Public-Safety/BPD-Arrests/3i3v-ibrt> | | | |
