@@ -3,18 +3,17 @@
 | Source | Link | Description | Status | Notes |
 |--------|------|-------------|--------|-------|
 | BPD Part 1 Victim Based Crime Data | <https://data.baltimorecity.gov/Public-Safety/BPD-Part-1-Victim-Based-Crime-Data/wsfq-mvij> ||||
-| Crime & Safety 2010-2014 | <http://bniajfi.org/vital_signs/data_downloads> | | | |
-| Crime & Safety 2010-2014 - Shape | <http://bniajfi.org/vital_signs/data_downloads> | | | |
-| BPD Officer Involved Use of Force | <https://data.baltimorecity.gov/Public-Safety/BPD-Officer-Involved-Use-Of-Force/3w4d-kckv> | | | |
-| BPD Districts | <https://data.baltimorecity.gov/dataset/BPD-Districts/t8n4-my4m> | | | |
 | BPD Arrests | <https://data.baltimorecity.gov/Public-Safety/BPD-Arrests/3i3v-ibrt> | | | |
+| BPD Officer Involved Use of Force | <https://data.baltimorecity.gov/Public-Safety/BPD-Officer-Involved-Use-Of-Force/3w4d-kckv> | | | |
 | Calls for Service | <https://data.baltimorecity.gov/Public-Safety/Calls-for-Service/xviu-ezkt> | | | |
-| Parking Citations | <https://data.baltimorecity.gov/Transportation/Parking-Citations/n4ma-fj3m> | | | |
-| ECB Citations | <https://data.baltimorecity.gov/City-Services/ECB-Citations/ywty-nmtg> | | | |
 | MDTA Accidents Map | Link is confusing and takes you to an online map, but it EXISTS! | | | |
-| Gun Offenders | <https://data.baltimorecity.gov/Public-Safety/Gun-Offenders/aivj-4x23> | | | |
 | Crime Camera | <https://data.baltimorecity.gov/Public-Safety/Crime-Camera/nxbm-dfav> | | | |
 | CCTV Cameras | <https://data.baltimorecity.gov/Public-Safety/CCTV-Cameras/y3f4-umna> | | | |
+| Parking Citations | <https://data.baltimorecity.gov/Transportation/Parking-Citations/n4ma-fj3m> | | | |
+| ECB Citations | <https://data.baltimorecity.gov/City-Services/ECB-Citations/ywty-nmtg> | | | |
+| Gun Offenders | <https://data.baltimorecity.gov/Public-Safety/Gun-Offenders/aivj-4x23> | | | |
+| Crime & Safety 2010-2014 | <http://bniajfi.org/vital_signs/data_downloads> | | | |
+| Crime & Safety 2010-2014 - Shape | <http://bniajfi.org/vital_signs/data_downloads> | | | |
 
 
 # Government Buildings
@@ -59,3 +58,4 @@
 |--------|------|-------------|--------|-------|
 | Census Demographics | <https://data.baltimorecity.gov/Neighborhoods/Census-Demographics-2010-2014-/t7sb-aegk> | | | |
 | Parcels | <https://data.baltimorecity.gov/Health/Assisted-Living-Facilities/q2vm-e9dp> | Polygon feature representing property boundaries as defined by national data content standards promoted by the Federal Geographic Data Committee (FGDC).Last Updated 2008 | | |
+| BPD Districts | <https://data.baltimorecity.gov/dataset/BPD-Districts/t8n4-my4m> | | | |
