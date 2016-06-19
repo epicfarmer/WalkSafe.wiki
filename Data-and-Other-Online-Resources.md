@@ -5,6 +5,7 @@
 | BPD Part 1 Victim Based Crime Data | <https://data.baltimorecity.gov/Public-Safety/BPD-Part-1-Victim-Based-Crime-Data/wsfq-mvij> ||||
 | BPD Arrests | <https://data.baltimorecity.gov/Public-Safety/BPD-Arrests/3i3v-ibrt> | | | |
 | BPD Officer Involved Use of Force | <https://data.baltimorecity.gov/Public-Safety/BPD-Officer-Involved-Use-Of-Force/3w4d-kckv> | | | |
+| Summarized Crime Report - Week 23 | <https://data.baltimorecity.gov/Public-Safety/Summarized-Crime-Data-By-District-Week-23/4nh3-w6zf> | Does this update weekly? Can't find past weeks. | | |
 | Calls for Service | <https://data.baltimorecity.gov/Public-Safety/Calls-for-Service/xviu-ezkt> | | | |
 | MDTA Accidents Map | Link is confusing and takes you to an online map, but it EXISTS! | | | |
 | Crime Camera | <https://data.baltimorecity.gov/Public-Safety/Crime-Camera/nxbm-dfav> | | | |
