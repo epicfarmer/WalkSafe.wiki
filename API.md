@@ -29,6 +29,10 @@ Will look a lot like a [Google Directions Response](https://developers.google.co
 * routes. Each route will have an extra parameter called "safe_score"
 * available_travel_modes (will deal with later)
 
+#### safe_score
+
+Write this, Josh, please!!
+
 ### Example
 
 TODO
