@@ -1,8 +1,9 @@
 # Directions with Scores
 
-Parameters
-* Source 
-* Destination
+## Parameters
+* origin - as seen on https://developers.google.com/maps/documentation/javascript/directions
+* destination - as seen on https://developers.google.com/maps/documentation/javascript/directions
+* unitSystem - as seen on https://developers.google.com/maps/documentation/javascript/directions
 
-Gets 3 routes and returns the scores and directions for all of them.
-
+## Results
+Gets multiple routes and returns the scores and directions for all of them.
