@@ -2,6 +2,8 @@
 
 Gets multiple routes. Returns the scores and directions for all of them.
 
+BaseURL: `https://server/api/directionsWithScores`
+
 ## Parameters
 
 See https://developers.google.com/maps/documentation/javascript/directions for more info on these parameters
