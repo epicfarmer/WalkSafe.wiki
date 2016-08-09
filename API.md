@@ -1,6 +1,6 @@
 # Directions with Scores
 
-Gets the fastest route. Returns the scores and directions.
+Gets the fastest route. Returns the safety scores and directions.
 
 BaseURL: `https://server/api/directionsWithScores`
 
